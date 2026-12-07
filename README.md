@@ -221,6 +221,7 @@ Creating content without showing your face is one of the fastest-growing content
 - [Buzzsprout](https://www.buzzsprout.com/) — Easy podcast hosting and distribution.
 - [Transistor](https://transistor.fm/) — Podcast hosting with analytics and multiple shows.
 - [Descript](https://www.descript.com/) — Edit podcasts by editing the transcript.
+- [Make AutoCut](https://make-autocut.com/) — Browser-based pause detection and trimming for audio and video, with a free preview.
 
 ---
 
