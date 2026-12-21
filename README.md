@@ -227,6 +227,7 @@ Creating content without showing your face is one of the fastest-growing content
 ## Analytics & Growth
 
 ### YouTube Analytics
+- [B2B Influencers](https://b2binfluencer.marketing/youtube-channels/) — Compare B2B YouTube channels by topic, audience size and sponsor history.
 - [VidIQ](https://vidiq.com/) — YouTube SEO, keyword research, and competitor analysis.
 - [TubeBuddy](https://www.tubebuddy.com/) — YouTube channel management and A/B testing.
 - [Social Blade](https://socialblade.com/) — Public statistics and analytics for YouTube, Twitch, Instagram.
