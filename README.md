@@ -84,6 +84,7 @@ Whether you're building a YouTube channel, growing on TikTok, writing newsletter
 - [Buffer](https://buffer.com/) — Simple social media scheduling and analytics.
 - [Later](https://later.com/) — Visual content calendar, especially strong for Instagram.
 - [Hootsuite](https://www.hootsuite.com/) — Enterprise social media management platform.
+- [Sofia](https://www.sofia-post.com/en) — Review captions and schedule social posts from photos shared via WhatsApp.
 - [Typefully](https://typefully.com/) — Twitter/X thread composer and scheduler with analytics.
 - [Publer](https://publer.io/) — Multi-platform scheduling with AI caption generation.
 
